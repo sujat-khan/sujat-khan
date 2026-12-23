@@ -1,6 +1,6 @@
 # Hi there, I'm Sujat 👋
 
-### **Data Scientist | MLOps Engineer | Data Engineer | AI/ML Practitioner**
+### **Data Science | Data Engineering | AI Engineering**
 *Building robust, end-to-end data & machine learning pipelines, scalable lakehouse architectures, production MLOps systems, and applied Generative AI solutions.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujatkhan)
